@@ -11,7 +11,7 @@ output:
 knitr::opts_chunk$set(echo = FALSE)
 ```
 
-## Week 3 Assighnment
+## Week 3 Assignment
 
 Plotly example using the diamonds data.
 
