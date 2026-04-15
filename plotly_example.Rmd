@@ -1,0 +1,35 @@
+---
+title: "PlotlyExample"
+author: "J.J. Wesselink"
+date: "2026-04-15"
+output:
+  ioslides_presentation: default
+  slidy_presentation: default
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+## Week 3 Assighnment
+
+Plotly example using the diamonds data.
+
+
+## Diamonds
+
+```{r diamonds, echo=FALSE, warning=FALSE}
+suppressPackageStartupMessages(library(plotly))
+d <- diamonds[sample(nrow(diamonds), 1000), ]
+
+plot_ly(
+  data = d,
+  x = ~carat, 
+  y = ~price,
+  type='scatter',
+  mode='markers',
+  color = ~carat, 
+  size = ~carat
+) %>% layout(xaxis=list(title='carat'), yaxis=list(title='price'))
+```
+
